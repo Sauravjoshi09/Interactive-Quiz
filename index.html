@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Quiz Game</title>
+<link rel="stylesheet" href="gamestyle.css">
+</head>
+<body>
+<div class="quiz-container">
+    <h1>Interactive Quiz Game</h1>
+    <div id="start-screen">
+        <button id="startBtn">Start Game</button>
+    </div>
+    <div id="quiz" class="hidden">
+        <div id="question">Question will appear here</div>
+        <div class="options">
+            <button class="option" id="option1"></button>
+            <button class="option" id="option2"></button>
+            <button class="option" id="option3"></button>
+            <button class="option" id="option4"></button>
+        </div>
+        <button id="nextBtn" class="hidden">Next Question</button>
+    </div>
+    <div id="end-screen" class="hidden">
+        <h2 id="finalScore"></h2>
+        <button id="resetBtn">Play Again</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
